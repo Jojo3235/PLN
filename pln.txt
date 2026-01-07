@@ -1,0 +1,1 @@
+pesos de un modelo: son aquellos susceptibles de ser aprendidospor el modelo

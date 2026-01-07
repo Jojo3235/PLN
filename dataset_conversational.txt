@@ -1,0 +1,580 @@
+Hola, ¿cómo estás?
+Buenos días, ¿qué tal tu día?
+¿Tienes planes para el fin de semana?
+Me encantaría ir al cine contigo
+¿Has visto esa nueva película?
+El clima está perfecto hoy
+Hace mucho frío esta mañana
+¿A qué hora nos vemos mañana?
+Estoy un poco cansado del trabajo
+¿Quieres tomar un café?
+Me gusta mucho tu camisa
+¿Dónde compraste esos zapatos?
+Tengo que ir al supermercado
+¿Necesitas algo de la tienda?
+La comida estaba deliciosa
+¿Conoces algún buen restaurante?
+Me encanta escuchar música
+¿Qué tipo de música te gusta?
+Estoy leyendo un libro interesante
+¿Has leído algo bueno últimamente?
+El tráfico está terrible hoy
+Llegué tarde por el autobús
+¿Cuánto cuesta ese producto?
+Es demasiado caro para mí
+Voy a ahorrar para comprarlo
+¿Me puedes ayudar con esto?
+Claro, con gusto te ayudo
+No entiendo esta explicación
+¿Podrías repetirlo por favor?
+Gracias por tu ayuda
+De nada, cuando quieras
+Disculpa, no te escuché bien
+¿Puedes hablar más alto?
+El tren sale a las cinco
+No quiero perder el vuelo
+¿A qué hora cierra la tienda?
+Abre todos los días menos domingos
+Me duele un poco la cabeza
+Deberías tomar un analgésico
+Voy al médico mañana
+Espero que te mejores pronto
+¿Cómo estuvo tu examen?
+Creo que me fue bastante bien
+Estoy nervioso por la entrevista
+Tranquilo, vas a hacerlo genial
+¿Jugamos al fútbol este sábado?
+Me encantaría pero estoy ocupado
+¿Viste el partido anoche?
+Fue un juego increíble
+Mi equipo ganó por tres goles
+Felicidades, debe estar emocionado
+¿Tienes hambre?
+Sí, estoy muriendo de hambre
+Vamos a comer algo
+¿Qué te apetece comer?
+Me gustaría pizza
+Yo prefiero comida china
+¿Pedimos a domicilio?
+Mejor vamos al restaurante
+¿Has estado en ese lugar?
+No, es mi primera vez
+Te va a encantar, confía en mí
+¿Cuál es tu comida favorita?
+Me encanta la pasta italiana
+También me gusta la comida mexicana
+¿Cocinas a menudo?
+Intento cocinar todos los días
+No soy muy bueno cocinando
+La práctica hace al maestro
+¿Tienes alguna mascota?
+Tengo un perro muy travieso
+Los gatos son más independientes
+Me gustaría tener un loro
+¿Cómo se llama tu mascota?
+Se llama Max, tiene tres años
+¿Dónde vives actualmente?
+Vivo en el centro de la ciudad
+Me mudé aquí hace seis meses
+¿Te gusta tu nuevo apartamento?
+Sí, es muy cómodo y espacioso
+El vecindario es muy tranquilo
+¿Hay buenas escuelas cerca?
+Sí, hay varias opciones excelentes
+¿Trabajas o estudias?
+Trabajo en una oficina
+Estudio ingeniería en la universidad
+¿Cuánto falta para graduarte?
+Me queda un año más
+El tiempo pasa muy rápido
+¿Qué vas a hacer después?
+Buscaré trabajo en mi área
+Quizás estudie una maestría
+¿Te gusta tu carrera?
+Sí, es muy interesante
+A veces es muy difícil
+Todo esfuerzo vale la pena
+¿Haces ejercicio regularmente?
+Voy al gimnasio tres veces por semana
+Prefiero correr al aire libre
+El ejercicio es muy importante
+¿Cuántos kilómetros corres?
+Normalmente corro cinco kilómetros
+Quiero mejorar mi resistencia
+Deberías entrenar con constancia
+¿Practicas algún deporte?
+Juego baloncesto con amigos
+Me gusta nadar en verano
+El tenis es muy divertido
+¿Vas a la playa seguido?
+Voy cada vez que puedo
+El agua está muy fría hoy
+Prefiero la piscina climatizada
+¿Sabes bucear?
+Tomé clases el año pasado
+El mundo submarino es fascinante
+¿Has visto peces tropicales?
+Sí, son muy coloridos
+Me gustaría hacer snorkel
+¿Viajas frecuentemente?
+Viajo por trabajo a veces
+Me encantaría viajar más
+¿Cuál es tu destino favorito?
+Me encantó París
+Italia tiene una cultura increíble
+Quiero conocer Japón
+¿Has estado en Asia?
+No, pero está en mi lista
+Los vuelos son muy caros
+Vale la pena ahorrar para viajar
+¿Prefieres playa o montaña?
+Me gustan ambos lugares
+La montaña es más relajante
+La playa es perfecta en verano
+¿Esquías en invierno?
+Nunca he esquiado antes
+Es más difícil de lo que parece
+Deberías tomar clases primero
+¿Cuál es tu temporada favorita?
+Me encanta la primavera
+El otoño tiene colores hermosos
+El verano es perfecto para viajar
+Hace mucho calor en agosto
+Prefiero el clima templado
+¿Llueve mucho aquí?
+En invierno llueve bastante
+Siempre llevo paraguas conmigo
+Hoy el cielo está despejado
+Parece que hará buen tiempo
+¿Viste el amanecer hoy?
+Sí, fue espectacular
+Me levanto muy temprano
+Yo prefiero dormir hasta tarde
+¿A qué hora te acuestas?
+Normalmente a las once
+Debería dormir más horas
+El sueño es muy importante
+¿Duermes bien por las noches?
+A veces tengo insomnio
+Intenta relajarte antes de dormir
+Voy a probar con meditación
+¿Practicas yoga?
+Empecé hace poco tiempo
+Es excelente para el estrés
+Me siento más flexible ahora
+¿Cuántas veces a la semana practicas?
+Voy a clases dos veces
+Debería hacer más ejercicio
+Lo importante es ser constante
+¿Tienes algún hobby?
+Me gusta pintar en mi tiempo libre
+La fotografía es mi pasión
+Colecciono monedas antiguas
+¿Tocas algún instrumento?
+Toco la guitarra desde niño
+Me gustaría aprender piano
+La música es muy relajante
+¿Vas a conciertos?
+Voy cuando puedo conseguir entradas
+Vi a mi banda favorita el mes pasado
+La experiencia en vivo es única
+¿Qué género musical prefieres?
+Me gusta el rock clásico
+El jazz es muy sofisticado
+La música electrónica es energética
+¿Bailas bien?
+No soy muy bueno bailando
+Tomé clases de salsa
+La práctica mejora el ritmo
+¿Vas a discotecas?
+A veces salgo con amigos
+Prefiero bares más tranquilos
+La música está muy alta ahí
+¿Bebes alcohol?
+Solo ocasionalmente
+Prefiero bebidas sin alcohol
+Un vino en la cena está bien
+¿Fumas cigarrillos?
+No, nunca he fumado
+Es malo para la salud
+Dejé de fumar hace años
+¿Tienes hermanos?
+Tengo dos hermanas mayores
+Soy hijo único
+Mi hermano vive en otra ciudad
+¿Ves a tu familia seguido?
+Los visito cada fin de semana
+Viven un poco lejos
+Hablamos por teléfono diariamente
+¿Cómo está tu mamá?
+Está muy bien, gracias
+Le enviaré tus saludos
+¿Cuándo es su cumpleaños?
+Es el próximo mes
+Voy a organizar una fiesta
+¿Necesitas ayuda con los preparativos?
+Sí, sería genial tu ayuda
+Podemos decorar juntos
+¿Qué le vas a regalar?
+Aún no lo he decidido
+Le gusta leer novelas
+Un buen libro sería perfecto
+¿Conoces alguna librería?
+Hay una excelente cerca del centro
+Los libros están en oferta
+Vamos juntos mañana
+¿A qué hora te viene bien?
+Cualquier hora después del mediodía
+Tengo una reunión por la mañana
+Nos vemos a las tres entonces
+Perfecto, ahí estaré puntual
+¿Conoces la dirección?
+Te envío la ubicación por mensaje
+Mi teléfono se quedó sin batería
+¿Puedo usar tu cargador?
+Claro, está en mi mochila
+Gracias, eres muy amable
+¿Tienes datos móviles?
+Sí, pero se están agotando
+Hay WiFi gratis aquí
+¿Cuál es la contraseña?
+Está escrita en la pared
+Ya me conecté, gracias
+¿Usas redes sociales?
+Sí, principalmente Instagram
+Facebook ya no es tan popular
+TikTok es muy entretenido
+¿Cuántos seguidores tienes?
+No muchos, solo amigos cercanos
+No me importan los números
+Lo importante es compartir momentos
+¿Subes fotos frecuentemente?
+Solo cosas interesantes
+Las historias son más divertidas
+Los videos cortos están de moda
+¿Has probado hacer streaming?
+No, me da un poco de vergüenza
+Muchos ganan dinero con eso
+Requiere mucha dedicación
+¿Juegas videojuegos?
+Sí, en mis ratos libres
+Los juegos de estrategia son mis favoritos
+Prefiero juegos de deportes
+¿Tienes una consola?
+Tengo PlayStation y Xbox
+Juego más en la computadora
+Los juegos móviles son convenientes
+¿Juegas online con amigos?
+Sí, casi todas las noches
+Es divertido jugar en equipo
+A veces hay gente muy tóxica
+¿Qué nivel tienes en el juego?
+Estoy en nivel avanzado
+He jugado durante años
+Quiero llegar al máximo nivel
+¿Participas en torneos?
+Lo he pensado pero no me animo
+Hay premios muy buenos
+La competencia es muy intensa
+¿Ves series de televisión?
+Sí, estoy enganchado con una
+Netflix tiene buen contenido
+¿Cuál me recomiendas?
+Depende de qué te guste
+Las de suspenso son emocionantes
+Las comedias me relajan
+¿Has visto la última temporada?
+No, no me hagas spoilers
+Voy por el tercer episodio
+El final es impresionante
+¿Cuántos episodios quedan?
+Solo dos más esta temporada
+No puedo esperar a verlos
+¿Cuándo sale la siguiente temporada?
+Creo que el próximo año
+La producción toma tiempo
+Vale la pena la espera
+¿Ves películas en el cine?
+Sí, me encanta la experiencia
+Las palomitas son obligatorias
+Las películas de acción son mejores en pantalla grande
+¿Prefieres comedia o drama?
+Me gustan las comedias románticas
+Los dramas son muy emotivos
+Las películas de terror me asustan
+¿Viste esa película de miedo?
+No pude dormir después
+Fui con amigos y gritamos
+No me gustan esas películas
+¿Prefieres verlas de día?
+Definitivamente, son menos aterradoras
+La noche hace todo más intenso
+Prefiero películas alegres
+¿Has ido al teatro?
+Fui a ver una obra musical
+Las actuaciones en vivo son increíbles
+Los boletos son costosos
+¿Qué obra viste?
+Era una adaptación de un clásico
+Los actores fueron excepcionales
+La música era hermosa
+¿Te gusta el arte?
+Visito museos cuando puedo
+La pintura moderna me confunde
+El arte clásico es atemporal
+¿Has estado en una galería?
+Sí, hay una exposición interesante
+Las esculturas son impresionantes
+Me gusta la fotografía artística
+¿Tomas fotos con tu celular?
+Sí, todo el tiempo
+Tengo miles de fotos guardadas
+Debería organizarlas mejor
+¿Haces copias de respaldo?
+Las guardo en la nube
+Perdí fotos una vez
+Es importante tener respaldo
+¿Usas aplicaciones de edición?
+Sí, hay muchas gratuitas
+Los filtros mejoran las fotos
+No abuses de la edición
+¿Prefieres fotos naturales?
+Sí, sin mucho retoque
+La autenticidad es importante
+Las fotos editadas se ven falsas
+¿Te tomas muchas selfies?
+Solo en ocasiones especiales
+No me gusta salir en fotos
+La confianza es lo importante
+¿Qué opinas de los influencers?
+Algunos son muy inspiradores
+Otros solo venden productos
+Es un trabajo como cualquier otro
+¿Te gustaría ser influencer?
+No, prefiero mi privacidad
+Parece mucho trabajo
+La presión debe ser enorme
+¿Sigues a algún famoso?
+A algunos por entretenimiento
+No me obsesiono con celebridades
+Prefiero seguir a amigos
+¿Has conocido a alguien famoso?
+Una vez vi a un actor
+No me atreví a pedirle foto
+Deben cansarse de eso
+¿Pides autógrafos?
+Nunca he pedido uno
+Parece algo anticuado ahora
+Las fotos son más comunes
+¿Coleccionas algo?
+Tengo una colección de cómics
+Las figuras de acción son caras
+Coleccionar puede ser costoso
+¿Dónde compras esas cosas?
+En tiendas especializadas
+Internet tiene mejores precios
+A veces encuentro gangas usadas
+¿Vendes algo que no uses?
+Debería hacer limpieza
+Hay aplicaciones para vender
+El espacio es valioso
+¿Eres minimalista?
+Intento tener solo lo necesario
+Es difícil deshacerse de cosas
+Los recuerdos están en objetos
+¿Guardas muchas cosas viejas?
+Tengo cajas en el ático
+Algún día las revisaré
+La nostalgia es poderosa
+¿Miras fotos antiguas?
+A veces me pongo nostálgico
+Es bonito recordar momentos
+El tiempo pasa demasiado rápido
+¿Mantienes contacto con amigos viejos?
+Con algunos por redes sociales
+Es difícil mantener amistades
+La vida nos lleva por caminos diferentes
+¿Hiciste amigos nuevos recientemente?
+Conocí gente interesante en el trabajo
+Las amistades de adulto son diferentes
+Cuesta más abrirse con el tiempo
+¿Sales mucho con amigos?
+Los fines de semana generalmente
+Todos estamos muy ocupados
+Es importante hacer tiempo para ellos
+¿Qué hacen cuando se reúnen?
+A veces solo conversamos
+Jugamos juegos de mesa
+Salimos a caminar por el parque
+¿Hay un parque bonito cerca?
+Sí, tiene áreas verdes hermosas
+Es perfecto para hacer picnic
+Los fines de semana está lleno
+¿Llevas a tus hijos ahí?
+No tengo hijos todavía
+Veo muchas familias felices
+Algún día quiero tener familia
+¿Quieres casarte algún día?
+Me gustaría encontrar a alguien especial
+El matrimonio es un gran compromiso
+Lo importante es ser feliz
+¿Estás en una relación?
+Actualmente estoy soltero
+Las relaciones requieren trabajo
+Prefiero enfocarme en mí ahora
+¿Usas aplicaciones de citas?
+Las probé pero no son para mí
+Algunas personas tienen éxito con ellas
+Prefiero conocer gente en persona
+¿Cómo conociste a tu pareja?
+Nos presentó un amigo común
+Fue amor a primera vista
+Llevamos tres años juntos
+¿Viven juntos?
+Sí, nos mudamos hace poco
+Compartir espacio tiene sus retos
+Pero es una experiencia bonita
+¿Cómo dividen las tareas del hogar?
+Tratamos de ser equitativos
+Yo cocino y ella limpia
+La comunicación es clave
+¿Discuten seguido?
+Como cualquier pareja normal
+Lo importante es resolver conflictos
+Nunca nos acostamos enojados
+¿Tienen planes a futuro?
+Queremos viajar juntos más
+Tal vez comprar una casa
+Los sueños compartidos unen
+¿Ahorran para algo específico?
+Estamos ahorrando para un auto
+También para emergencias
+Es importante tener un fondo
+¿Llevas un presupuesto?
+Intento controlar mis gastos
+Las aplicaciones ayudan mucho
+A veces me excedo comprando
+¿Qué compraste recientemente?
+Unos zapatos que no necesitaba
+Las compras impulsivas son peligrosas
+Debo ser más disciplinado
+¿Compras online o en tiendas?
+Prefiero ver productos en persona
+Online es más conveniente
+Las devoluciones pueden ser complicadas
+¿Has tenido problemas con envíos?
+Una vez llegó el producto equivocado
+El servicio al cliente lo resolvió
+Ahora reviso las reseñas primero
+¿Confías en las reseñas online?
+Algunas parecen falsas
+Leo varias antes de decidir
+Las fotos de clientes ayudan
+¿Dejas reseñas tú mismo?
+Solo cuando la experiencia fue excepcional
+O muy mala para advertir
+Es útil para otros compradores
+¿Recomiendas productos a amigos?
+Sí, cuando encuentro algo bueno
+El boca a boca es poderoso
+Me gusta ayudar a otros
+¿Pides recomendaciones antes de comprar?
+Siempre consulto con conocidos
+Las opiniones reales son valiosas
+Prefiero no arriesgar mi dinero
+¿Eres bueno administrando dinero?
+Estoy aprendiendo poco a poco
+Cometí errores en el pasado
+La educación financiera es importante
+¿Inviertes tu dinero?
+Tengo algunos ahorros invertidos
+Es intimidante al principio
+La asesoría profesional ayuda
+¿Conoces sobre el mercado de valores?
+Muy poco, es complicado
+He leído algunos libros
+Prefiero inversiones seguras
+¿Tienes un plan de retiro?
+Debería empezar a pensar en eso
+Nunca es muy temprano
+El tiempo hace maravillas con el interés compuesto
+¿Te preocupa el futuro?
+A veces, es incierto
+Trato de vivir el presente
+Planificar da tranquilidad
+¿Eres optimista o pesimista?
+Intento ser realista
+El optimismo ayuda en tiempos difíciles
+Pero hay que ser prudente
+¿Cómo manejas el estrés?
+Hago ejercicio y medito
+Hablar con amigos ayuda
+A veces solo necesito tiempo solo
+¿Tienes ansiedad?
+Ocasionalmente me siento ansioso
+La terapia ha sido útil
+No hay vergüenza en pedir ayuda
+¿Vas al psicólogo?
+Fui durante un tiempo
+Todos deberíamos ir
+La salud mental es importante
+¿Cómo te cuidas emocionalmente?
+Trato de dormir bien
+Hago cosas que disfruto
+Me rodeo de gente positiva
+¿Qué te hace feliz?
+Las pequeñas cosas de la vida
+Pasar tiempo con seres queridos
+Un buen café por la mañana
+¿Cuál es tu mayor sueño?
+Viajar por todo el mundo
+Escribir un libro algún día
+Hacer una diferencia positiva
+¿Qué te inspira?
+Las historias de superación
+La naturaleza y su belleza
+Las personas apasionadas
+¿Tienes algún modelo a seguir?
+Admiro a varios líderes
+Mis padres son mis héroes
+Cada persona tiene algo que enseñar
+¿Qué consejo le darías a tu yo más joven?
+No te preocupes tanto
+Disfruta cada momento
+Los errores son aprendizaje
+¿Te arrepientes de algo?
+De no arriesgar más
+Pero todo pasa por algo
+El pasado nos forma
+¿Crees en el destino?
+No estoy seguro
+Creo que creamos nuestro camino
+Un poco de ambos quizás
+¿Eres religioso?
+Tengo mis creencias personales
+Respeto todas las religiones
+La espiritualidad es individual
+¿Meditas o rezas?
+Medito ocasionalmente
+Me ayuda a centrarme
+Cada quien encuentra su paz
+¿Crees en la vida después de la muerte?
+Es un misterio interesante
+Nadie sabe con certeza
+Prefiero enfocarme en el ahora
+¿Le temes a la muerte?
+Es natural sentir temor
+Intento no pensar mucho en ello
+Vivir plenamente es lo importante
+¿Qué harías si supieras que te queda un año?
+Viajaría sin parar
+Pasaría tiempo con familia
+Haría todo lo que siempre quise
+¿Tienes una lista de deseos?
+Sí, varias cosas pendientes
+Ir en paracaídas está ahí
+Aprender otro idioma también
+¿Hablas otros idiomas?
+Estoy aprendiendo inglés
+Me gustaría hablar francés
+Los idiomas abren puertas
